@@ -23,3 +23,11 @@ La fase centrale del progetto confronta l'efficacia di tre diversi paradigmi per
 * Representation learning (Deep Features): basato sull'estrazione automatica di caratteristiche ad alto livello di astrazione tramite reti neurali convoluzionali e tecniche di transfer learning.
 
 Le rappresentazioni visive ottenute alimentano infine il motore di interrogazione del sistema CBIR, il quale calcola la distanza vettoriale per restituire gli indumenti del database più affini alla query di ingresso. L'obiettivo finale è la valutazione sperimentale e comparativa di questi approcci, al fine di evidenziare i punti di forza e i limiti di ciascun metodo nell'analisi dell'abbigliamento.
+
+
+## Indice della Relazione
+1. [Introduzione al problema](Index.md)
+2. [Stato dell'arte](1. Stato dell'arte.md)
+3. [Approccio sviluppato](3.Approccio sviluppato.md)
+4. [Valutazione Sperimentale](4.ValutazioneSperimentale.md)
+5. [Conclusioni e Sviluppi futuri](5.Conclusioni e Sviluppi futuri.md)
