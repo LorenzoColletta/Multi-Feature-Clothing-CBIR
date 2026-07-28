@@ -33,7 +33,7 @@ Le rappresentazioni visive ottenute alimentano infine il motore di interrogazion
 
 ## Indice della Relazione
 1. [Introduzione al problema](index.md)
-2. [Stato dell'arte](1.Stato-arte.md)
+2. [Stato dell'arte](2.Stato-arte.md)
 3. [Approccio sviluppato](3.Approccio-sviluppato.md)
 4. [Valutazione Sperimentale](4.Valutazione-Sperimentale.md)
 5. [Conclusioni e Sviluppi futuri](5.Conclusioni-e-Sviluppi-futuri.md)
