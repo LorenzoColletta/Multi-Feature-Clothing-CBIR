@@ -1,3 +1,9 @@
+---
+layout: default
+title: Introduzione al problema
+nav_order: 1
+---
+
 # Implementazione di un sistema di Content-Based Image Retrieval (CBIR) basato sul dataset Clothing Co-Parsing.
 
 **Corso**: Visione Artificiale  
